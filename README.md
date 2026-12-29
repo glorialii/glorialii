@@ -3,76 +3,83 @@
 </h1>
 
 <p align="center">
-  4th-year computer science at Carleton. I like backend work, databases,
-  and building systems that act like the real thing.
+  <b>4th-year Computer Science @ Carleton University</b><br>
+  backend, neural networks and machine learning, databases, and building real-world systems
+</p>
+
+<h2 align="center">contact me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gloria-li-51339a240/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=light"></picture></a>
+  &nbsp;
+  <a href="mailto:gloriali4cu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark"><img alt="Email me" src="https://skillicons.dev/icons?i=gmail&theme=light"></picture></a>
+</p>
+
+<h2 align="center">what i work with</h2>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Python, PostgreSQL, C++, C#, JavaScript, React, HTML, CSS, Qt, OpenCV, Git, GitHub, Linux, Figma, VS Code" src="./assets/stack-light.svg" width="540"></picture>
+</p>
+
+<h2 align="center">currently building: <a href="https://github.com/glorialii/sola-app">sola</a></h2>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sola-dark.svg"><img alt="Sunlight moving across a shared room through the day" src="./assets/sola-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gloria-li-51339a240/">LinkedIn</a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="mailto:gloriali4cu@gmail.com">gloriali4cu@gmail.com</a>
+  a room planner that cares about walkways and sunlight
 </p>
 
-<br>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,css&theme=dark"><img alt="JavaScript, HTML, CSS" src="https://skillicons.dev/icons?i=js,html,css&theme=light" height="32"></picture>
+</p>
+
+<h2 align="center">projects</h2>
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/cheque-detector-dark.svg">
-        <img alt="A crooked photo of a cheque is found, straightened, then turned black and white" src="./assets/cheque-detector-light.svg" width="100%">
-      </picture>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cheque-detector-dark.svg"><img alt="A crooked cheque with its four corners found" src="./assets/cheque-detector-light.svg" width="420"></picture>
       <h3><a href="https://github.com/glorialii/ChequeDetector">Cheque Detector</a></h3>
-      <p>Takes a photo of a cheque, finds its corners, straightens it, then makes it black and white so it's easier to read. Built with Gillian Gonzales.</p>
-      <p><sub>Python, OpenCV, NumPy</sub></p>
+      <p>crooked cheque photo in, clean scan out</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,opencv&theme=dark"><img alt="Python, OpenCV" src="https://skillicons.dev/icons?i=python,opencv&theme=light" height="32"></picture>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/insulin-pump-dark.svg">
-        <img alt="Animated glucose readings with insulin delivery responding underneath" src="./assets/insulin-pump-light.svg" width="100%">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/insulin-pump-dark.svg"><img alt="Glucose readings with insulin delivery underneath" src="./assets/insulin-pump-light.svg" width="420"></picture>
       <h3><a href="https://github.com/nik3tR/Insulin-Pump-Sim">Insulin Pump Simulator</a></h3>
-      <p>ControlIQ-style insulin delivery that responds to simulated CGM readings. Team of four; I worked on basal delivery.</p>
-      <p><sub>C++, Qt</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/fitness-club-dark.svg">
-        <img alt="Animated barbell being loaded and lifted" src="./assets/fitness-club-light.svg" width="100%">
-      </picture>
-      <h3><a href="https://github.com/glorialii/health-fitness-club-system">Health &amp; Fitness Club System</a></h3>
-      <p>A command-line app for running a gym, with separate member, trainer and admin operations. Built with Alex Bon.</p>
-      <p><sub>Python, PostgreSQL</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/library-dark.svg">
-        <img alt="Animated bookshelf with books being checked out and returned" src="./assets/library-light.svg" width="100%">
-      </picture>
-      <h3>Library Database System</h3>
-      <p>A full SQL design, from the schema through to queries and triggers.</p>
-      <p><sub>PostgreSQL</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-tutor-dark.svg">
-        <img alt="Animated memory curve that decays more slowly after each review" src="./assets/ai-tutor-light.svg" width="100%">
-      </picture>
-      <h3>AI Tutor Program</h3>
-      <p>A tutoring agent that remembers you and uses spaced repetition to time reviews.</p>
-      <p><sub>Python, ML</sub></p>
+      <p>insulin that reacts to glucose</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,qt&theme=dark"><img alt="C++, Qt" src="https://skillicons.dev/icons?i=cpp,qt&theme=light" height="32"></picture>
     </td>
   </tr>
 </table>
 
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/fitness-club-dark.svg"><img alt="A loaded barbell" src="./assets/fitness-club-light.svg" width="420"></picture>
+      <h3><a href="https://github.com/glorialii/health-fitness-club-system">Health &amp; Fitness Club</a></h3>
+      <p>a gym, run from the terminal</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,postgresql&theme=dark"><img alt="Python, PostgreSQL" src="https://skillicons.dev/icons?i=python,postgresql&theme=light" height="32"></picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/library-dark.svg"><img alt="A shelf with one book being pulled out" src="./assets/library-light.svg" width="420"></picture>
+      <h3>Library Database</h3>
+      <p>a library in pure SQL</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgresql&theme=dark"><img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgresql&theme=light" height="32"></picture>
+    </td>
+  </tr>
+</table>
 
-Python, PostgreSQL, C++, C#<br>
-JavaScript, React, HTML, CSS, Qt<br>
-Git, Linux, VS Code, Figma
-
-Away from the keyboard it's UX design, fitness and travel.
+<table>
+  <tr>
+    <td width="50%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-tutor-dark.svg"><img alt="A memory curve that decays more slowly after each review" src="./assets/ai-tutor-light.svg" width="420"></picture>
+    </td>
+    <td width="50%">
+      <h3>AI Tutor</h3>
+      <p>a tutor that remembers you</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark"><img alt="Python" src="https://skillicons.dev/icons?i=python&theme=light" height="32"></picture>
+    </td>
+  </tr>
+</table>
