@@ -9,7 +9,7 @@
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/text/contact-dark.svg"><img alt="contact me" src="./assets/text/contact-light.svg"></picture></h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gloria-li-51339a240/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=light"></picture></a>
+  <a href="https://www.linkedin.com/in/gloria-l-51339a240/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=light"></picture></a>
   &nbsp;
   <a href="mailto:gloriali4cu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark"><img alt="Email me" src="https://skillicons.dev/icons?i=gmail&theme=light"></picture></a>
 </p>
