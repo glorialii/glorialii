@@ -70,16 +70,3 @@
     </td>
   </tr>
 </table>
-
-<table>
-  <tr>
-    <td width="50%">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-tutor-dark.svg"><img alt="A memory curve that decays more slowly after each review" src="./assets/ai-tutor-light.svg" width="420"></picture>
-    </td>
-    <td width="50%">
-      <h3>AI Tutor</h3>
-      <p>a tutor that remembers you</p>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark"><img alt="Python" src="https://skillicons.dev/icons?i=python&theme=light" height="32"></picture>
-    </td>
-  </tr>
-</table>
